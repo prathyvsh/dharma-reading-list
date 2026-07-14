@@ -4,3 +4,15 @@ Here is a small reading list that I compiled to understand the concept of Dharma
                                                                                                                                                  
 * [[https://archive.org/details/dli.calcutta.06575/page/n129/mode/2up][Consequential Evaluation and Practical Reason (2000)]]
 Amartya Sen
+
+* [[https://www.academia.edu/3219549/A_Realist_View_of_Hindu_Law][A Realist View of Hindu Law]]
+
+* [[https://www.jstor.org/stable/609361][Bhū-bharaṇa, bhū-pālana, bhū-bhojana: An Indian Conundrum]]
+
+This feels very similar the usus/fructus/abusus idea in Roman law
+
+---
+
+This is tangential but there were some interesting leads in this paper I read on gendering celibacy in Hindu religion: https://archive.org/details/celibacycultures0000unse/page/156/mode/2up
+
+Particularly interesting was this book on the [[https://www.goodreads.com/book/show/354652.The_Asrama_System][Āśrama system]] by Patrick Olivielle.
