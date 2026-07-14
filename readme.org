@@ -1,0 +1,6 @@
+* Dharma Reading List
+
+Here is a small reading list that I compiled to understand the concept of Dharma. My initial interest into this concept piqued when I found out (I think in a conversation with [[https://x.com/pranavpramod][Pranav]] that Krishna's advice to Arjuna in Gita has elements of both consequentialism and deontology in its message. He brought my notice to the fact that this is recognized in Amartya Sen's book [[https://en.wikipedia.org/wiki/The_Argumentative_Indian][The Argumentative Indian]]. On digging further, I found out a nice paper written by Amartya Sen on it.
+                                                                                                                                                 
+* [[https://archive.org/details/dli.calcutta.06575/page/n129/mode/2up][Consequential Evaluation and Practical Reason (2000)]]
+Amartya Sen
