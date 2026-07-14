@@ -6,8 +6,10 @@ Here is a small reading list that I compiled to understand the concept of Dharma
 Amartya Sen
 
 * [[https://www.academia.edu/3219549/A_Realist_View_of_Hindu_Law][A Realist View of Hindu Law]]
+Donald R. Davis, Jr.
 
 * [[https://www.jstor.org/stable/609361][Bhū-bharaṇa, bhū-pālana, bhū-bhojana: An Indian Conundrum]]
+J. Duncan M. Derrett
 
 This feels very similar the usus/fructus/abusus idea in Roman law
 
